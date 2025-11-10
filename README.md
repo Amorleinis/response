@@ -2,6 +2,20 @@
 
 **Standalone Incident Management and Response Orchestration**
 
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
+[![GitHub](https://img.shields.io/github/stars/Amorleinis/incident-response-engine?style=social)](https://github.com/Amorleinis/incident-response-engine)
+
+**By CyberGuard Industries - Lance Brady & AI Collaboration**
+
+## Quick Access
+
+<p align="center">
+  <img src="repository_qr.png" alt="Scan to visit repository" width="200"/>
+  <br>
+  <em>Scan to visit this repository on GitHub</em>
+</p>
+
 ## Overview
 
 The Threat Response Engine provides comprehensive incident response capabilities including:
